@@ -1,7 +1,7 @@
 Feature: OIP API DASHBOARD
     # choose tenant
-    @tenantvalid
-    Scenario: Valid request
+    @choosetenantwithvalidtimescale
+    Scenario: Valid request with valid tenant and time scale
         Given I build dynamic headers with:
             | key         | value      |
             | x-tenant-id | <tenantId> |
@@ -47,9 +47,8 @@ Feature: OIP API DASHBOARD
             | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed | 7d        |
             | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed | 30d       |
 
-
-    @tenantinvalidtimescale
-    Scenario: Invalid request
+    @choosetenantwithinvalidtimescale
+    Scenario: Invalid request with invalid time scale
         Given I build dynamic headers with:
             | key         | value      |
             | x-tenant-id | <tenantId> |
@@ -71,8 +70,8 @@ Feature: OIP API DASHBOARD
             | 281f8a07-4b13-465e-8b04-426ee8fd3430 |
             | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed |
 
-    @tenantinvalidtenant
-    Scenario: Invalid request
+    @choosetenantwithinvalidtenant
+    Scenario: Invalid request with invalid tenant
         Given I build dynamic headers with:
             | key         | value  |
             | x-tenant-id | 112145 |
@@ -90,8 +89,8 @@ Feature: OIP API DASHBOARD
             | 7d        |
             | 30d       |
 
-    @tenantinvalidtoken
-    Scenario: Invalid request
+    @choosetenantwithinvalidtoken
+    Scenario: Invalid request with invalid token
         Given I build dynamic headers with:
             | key         | value        |
             | x-tenant-id | {{tenantId}} |
@@ -109,8 +108,8 @@ Feature: OIP API DASHBOARD
 
 
     # module detail
-    @oipvalid
-    Scenario: Valid request
+    @statuspagewithvalidtimescale
+    Scenario: Valid request with valid time scale and status
         Given I build dynamic headers with:
             | key         | value        |
             | x-tenant-id | {{tenantId}} |
@@ -138,8 +137,8 @@ Feature: OIP API DASHBOARD
             | 30d       | failed   |
 
 
-    @oipinvalidtimescale
-    Scenario: Invalid request
+    @statuspagewithinvalidtimescale
+    Scenario: Invalid request with invalid time scale
         Given I build dynamic headers with:
             | key         | value        |
             | x-tenant-id | {{tenantId}} |
@@ -157,8 +156,8 @@ Feature: OIP API DASHBOARD
             | degraded |
             | failed   |
 
-    @oipinvalidstatus
-    Scenario: Invalid request
+    @statuspagewithinvalidstatus
+    Scenario: Invalid request with invalid status
         Given I build dynamic headers with:
             | key         | value        |
             | x-tenant-id | {{tenantId}} |
@@ -177,9 +176,8 @@ Feature: OIP API DASHBOARD
             | 7d        |
             | 30d       |
 
-
-    @oipinvalidtoken
-    Scenario: Invalid request
+    @statuspagewithinvalidtoken
+    Scenario: Invalid request with invalid token
         Given I build dynamic headers with:
             | key         | value        |
             | x-tenant-id | {{tenantId}} |
@@ -203,8 +201,8 @@ Feature: OIP API DASHBOARD
 
 
     # latency
-    @latencyvalid
-    Scenario: Valid request
+    @latencywithvalidtimescale
+    Scenario: Valid request time scale
         Given I build dynamic headers with:
             | key         | value        |
             | x-tenant-id | {{tenantId}} |
@@ -230,21 +228,24 @@ Feature: OIP API DASHBOARD
             | adminportal | 1h        |
             | adminportal | 24h       |
             | adminportal | 30d       |
-            | All DVCS    | 1h        |
-            | All DVCS    | 24h       |
-            | All DVCS    | 7d        |
-            | All DVCS    | 30d       |
+            |             | 1h        |
+            |             | 24h       |
+            |             | 7d        |
+            |             | 30d       |
             | heartbeat   | 1h        |
             | heartbeat   | 24h       |
             | heartbeat   | 7d        |
             | heartbeat   | 30d       |
 
 
-    @latencyinvalidtimescale
-    Scenario: Invalid request
+    @latencywithinvalidtimescale
+    Scenario: Invalid request time scale
         Given I build dynamic headers with:
             | key         | value        |
             | x-tenant-id | {{tenantId}} |
+        Given I build dynamic headers with:
+            | key         | value                                |
+            | x-tenant-id | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed |
         Given I am 'valid_token' authenticated on 'oip_service' service is
             And I build dynamic query params with:
             | key        | value        |
@@ -259,10 +260,11 @@ Feature: OIP API DASHBOARD
             | yfc         |
             | adminportal |
             | heartbeat   |
-            | All DVCS    |
+            |             |
 
-    @latencyinvalidtoken
-    Scenario: Invalid request
+
+    @latencywithinvalidtoken
+    Scenario: Invalid request with invalid token
         Given I build dynamic headers with:
             | key         | value        |
             | x-tenant-id | {{tenantId}} |
@@ -285,6 +287,66 @@ Feature: OIP API DASHBOARD
             | no_token      | 30d       |
 
 
+    @latencytopservicesvalid
+    Scenario: Valid request
+        Given I build dynamic headers with:
+            | key         | value                                |
+            | x-tenant-id | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed |
+        Given I am 'valid_token' authenticated on 'oip_service' service is
+            And I build dynamic query params with:
+            | key        | value        |
+            | projectKey | <projectKey> |
+            | timeScale  | <timeScale>  |
+        When I send "GET" request to "latencyTopServices" on "oip_service" service
+        Then The response status should be 200
+            And I save response body as "responseBody"
+        Examples:
+            | projectKey  | timeScale |
+            | yc          | 1h        |
+            | yc          | 24h       |
+            | yc          | 7d        |
+            | yc          | 30d       |
+            | yfc         | 24h       |
+            | yfc         | 1h        |
+            | yfc         | 7d        |
+            | yfc         | 30d       |
+            | adminportal | 7d        |
+            | adminportal | 1h        |
+            | adminportal | 24h       |
+            | adminportal | 30d       |
+            |             | 1h        |
+            |             | 24h       |
+            |             | 7d        |
+            |             | 30d       |
+            | heartbeat   | 1h        |
+            | heartbeat   | 24h       |
+            | heartbeat   | 7d        |
+            | heartbeat   | 30d       |
+
+
+    @latencytopservicesinvalidtoken
+    Scenario: Invalid request
+        Given I build dynamic headers with:
+            | key         | value                                |
+            | x-tenant-id | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed |
+        Given I am '<token>' authenticated on 'oip_service' service is
+            And I build dynamic query params with:
+            | key       | value       |
+            | timeScale | <timeScale> |
+        When I send "GET" request to "latencyTopServices" on "oip_service" service
+        Then The response status should be 401
+            And I save response body as "responseBody"
+        Examples:
+            | token         | timeScale |
+            | invalid_token | 1h        |
+            | invalid_token | 24h       |
+            | invalid_token | 7d        |
+            | invalid_token | 30d       |
+            | no_token      | 1h        |
+            | no_token      | 24h       |
+            | no_token      | 7d        |
+            | no_token      | 30d       |
+
     # overall availability
     @overallvalid
     Scenario: Valid request
@@ -304,7 +366,7 @@ Feature: OIP API DASHBOARD
             | yfc         |
             | adminportal |
             | heartbeat   |
-            | All DVCS    |
+            |             |
 
     @overallinvalid
     Scenario: Invalid request
@@ -324,7 +386,7 @@ Feature: OIP API DASHBOARD
             | yfc         |
             | adminportal |
             | heartbeat   |
-            | All DVCS    |
+            |             |
 
     @overallinvalidtoken
     Scenario: Invalid request
@@ -425,17 +487,12 @@ Feature: OIP API DASHBOARD
         Then The response status should be 403
             And I save response body as "responseBody"
         Examples:
-            | tenantId                             | module                               | submodule                            |
-            | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
-            | 3080adbb-1127-4101-b0b3-47e0a747f0e2 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
-            | ee92fab8-985f-4b0b-931d-d1d19151be45 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
-            | 32c89363-b532-468a-8828-d2a72038c7c1 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
-            | 884fab4d-cd56-40ed-ac47-830eac9bf9f9 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
-            | 74336175-95c1-4daf-811d-c7ce180f6235 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
-            | d6d6a632-b66f-4894-a27e-3aef6d5c387b | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
-            | 1acc963f-a736-4235-9baa-e3c581514f19 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
-            | 281f8a07-4b13-465e-8b04-426ee8fd3430 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+            | module                               | submodule                            | timeScale |
+            | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 | 1h        |
+            | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 | 24h       |
 
+
+    #Overall availability
     @overallinvalidtoken
     Scenario: Invalid request
         Given I build dynamic headers with:
@@ -449,5 +506,35 @@ Feature: OIP API DASHBOARD
             | token         |
             | invalid_token |
             | no_token      |
+
+
+    @submoduleinvalidtimescale
+    Scenario: Invalid request
+        Given I build dynamic headers with:
+            | key         | value     |
+            | x-tenant-id | Indonesia |
+        Given I am 'valid_token' authenticated on 'oip_service' service is
+            And I set path params:
+            | key       | value       |
+            | module    | <module>    |
+            | submodule | <submodule> |
+            And I build dynamic query params with:
+            | key       | value       |
+            | timeScale | <timeScale> |
+        When I send "GET" request to "submodule" on "oip_service" service
+        Then The response status should be 403
+            And I save response body as "responseBody"
+        Examples:
+            | tenantId                             | module                               | submodule                            |
+            | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+            | 3080adbb-1127-4101-b0b3-47e0a747f0e2 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+            | ee92fab8-985f-4b0b-931d-d1d19151be45 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+            | 32c89363-b532-468a-8828-d2a72038c7c1 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+            | 884fab4d-cd56-40ed-ac47-830eac9bf9f9 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+            | 74336175-95c1-4daf-811d-c7ce180f6235 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+            | d6d6a632-b66f-4894-a27e-3aef6d5c387b | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+            | 1acc963f-a736-4235-9baa-e3c581514f19 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+            | 281f8a07-4b13-465e-8b04-426ee8fd3430 | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 |
+
 
 
