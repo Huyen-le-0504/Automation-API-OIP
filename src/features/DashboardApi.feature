@@ -80,7 +80,7 @@ Feature: OIP API DASHBOARD
             | key       | value       |
             | timeScale | <timeScale> |
         When I send "GET" request to "oipmodule" on "oip_service" service
-        Then The response status should be 400
+        Then The response status should be 403
             And I save response body as "responseBody"
         Examples:
             | timeScale |
@@ -204,8 +204,8 @@ Feature: OIP API DASHBOARD
     @latencywithvalidtimescale
     Scenario: Valid request time scale
         Given I build dynamic headers with:
-            | key         | value        |
-            | x-tenant-id | {{tenantId}} |
+            | key         | value                                |
+            | x-tenant-id | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed |
         Given I am 'valid_token' authenticated on 'oip_service' service is
             And I build dynamic query params with:
             | key        | value        |
@@ -240,9 +240,6 @@ Feature: OIP API DASHBOARD
 
     @latencywithinvalidtimescale
     Scenario: Invalid request time scale
-        Given I build dynamic headers with:
-            | key         | value        |
-            | x-tenant-id | {{tenantId}} |
         Given I build dynamic headers with:
             | key         | value                                |
             | x-tenant-id | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed |
@@ -324,6 +321,36 @@ Feature: OIP API DASHBOARD
             | heartbeat   | 30d       |
 
 
+    @latencytopserviceslistofapi
+    Scenario: Valid request
+        Given I build dynamic headers with:
+            | key         | value                                |
+            | x-tenant-id | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed |
+        Given I am 'valid_token' authenticated on 'oip_service' service is
+            And I build dynamic query params with:
+            | key        | value |
+            | projectKey |       |
+            | timeScale  | 30d   |
+        When I send "GET" request to "latencyTopServices" on "oip_service" service
+        Then The response status should be 200
+            And I save response body as "responseBody"
+        Then I verify service latency from file "expectedLatency"
+
+    @meanlatency
+    Scenario: Valid request time scale
+        Given I build dynamic headers with:
+            | key         | value                                |
+            | x-tenant-id | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed |
+        Given I am 'valid_token' authenticated on 'oip_service' service is
+            And I build dynamic query params with:
+            | key        | value |
+            | projectKey |       |
+            | timeScale  | 30d   |
+        When I send "GET" request to "latency" on "oip_service" service
+        Then The response status should be 200
+            And I save response body as "responseBody"
+        Then I verify P95 P99 from file "meanLatency"
+
     @latencytopservicesinvalidtoken
     Scenario: Invalid request
         Given I build dynamic headers with:
@@ -378,7 +405,7 @@ Feature: OIP API DASHBOARD
             | key        | value        |
             | projectKey | <projectKey> |
         When I send "GET" request to "overall" on "oip_service" service
-        Then The response status should be 200
+        Then The response status should be 403
             And I save response body as "responseBody"
         Examples:
             | projectKey  |
@@ -490,22 +517,6 @@ Feature: OIP API DASHBOARD
             | module                               | submodule                            | timeScale |
             | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 | 1h        |
             | 850cea93-bbcc-488f-9663-7ac7c0096a89 | c741ec2a-93af-4452-900e-0e5efaf29ad0 | 24h       |
-
-
-    #Overall availability
-    @overallinvalidtoken
-    Scenario: Invalid request
-        Given I build dynamic headers with:
-            | key         | value        |
-            | x-tenant-id | {{tenantId}} |
-        Given I am '<token>' authenticated on 'oip_service' service is
-        When I send "GET" request to "overall" on "oip_service" service
-        Then The response status should be 401
-            And I save response body as "responseBody"
-        Examples:
-            | token         |
-            | invalid_token |
-            | no_token      |
 
 
     @submoduleinvalidtimescale

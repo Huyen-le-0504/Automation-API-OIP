@@ -1,0 +1,285 @@
+[
+    {
+        "latencyMs": 30004,
+        "serviceId": "129acd56-feb1-457a-b513-a2d47f676698",
+        "serviceName": "sh-fc-rewards-service",
+        "apiLatencies": [
+            {
+                "latencyMs": 30008.02,
+                "apiEndpoint": "GET /fc/loyalty/v2/campaign-reward-history"
+            },
+            {
+                "latencyMs": 30005.54,
+                "apiEndpoint": "GET /fc/loyalty/v2/campaign-reward-history/:rewardId"
+            },
+            {
+                "latencyMs": 2610.189999999999,
+                "apiEndpoint": "GET /fc/loyalty/v2/campaigns"
+            },
+            {
+                "latencyMs": 1918.6599999999999,
+                "apiEndpoint": "GET /fc/loyalty/v2/campaigns/:campaignId"
+            },
+            {
+                "latencyMs": 13.52,
+                "apiEndpoint": "POST /fc/loyalty/v2/trigger"
+            }
+        ]
+    },
+    {
+        "latencyMs": 23325.64,
+        "serviceId": "41d28e78-45a1-4549-b4ef-e80f1c7647d2",
+        "serviceName": "yc-loyalty-intermediate",
+        "apiLatencies": [
+            {
+                "latencyMs": 30695.95,
+                "apiEndpoint": "GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards"
+            },
+            {
+                "latencyMs": 30557.96,
+                "apiEndpoint": "GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id"
+            },
+            {
+                "latencyMs": 1482.1,
+                "apiEndpoint": "GET /v1/loyalty-user/loyalty-campaigns"
+            },
+            {
+                "latencyMs": 1370.4499999999991,
+                "apiEndpoint": "GET /api/v1/loyalty-user/loyalty-campaigns/:campaign_id"
+            },
+            {
+                "latencyMs": 1040.1,
+                "apiEndpoint": "GET /api/v1/loyalty-user/loyalty-campaigns"
+            },
+            {
+                "latencyMs": 366.32,
+                "apiEndpoint": "POST /api/v1/transactions/assign-points"
+            }
+        ]
+    },
+    {
+        "latencyMs": 3474.119999999996,
+        "serviceId": "17bbe52b-06ff-424d-a1fa-099eb956b2ca",
+        "serviceName": "sh-yaraconnect-admin-bff-service",
+        "apiLatencies": [
+            {
+                "latencyMs": 4155.0199999999995,
+                "apiEndpoint": "POST /admin/inventory"
+            },
+            {
+                "latencyMs": 1743.9599999999998,
+                "apiEndpoint": "POST /admin/shop-transaction"
+            },
+            {
+                "latencyMs": 1496.83,
+                "apiEndpoint": "PATCH /admin/shops/:shopId/status"
+            },
+            {
+                "latencyMs": 1427.57,
+                "apiEndpoint": "PATCH /admin/shops/:shopId/re-activate"
+            },
+            {
+                "latencyMs": 1020.38,
+                "apiEndpoint": "POST /admin/adminShopTransactions/campaigns"
+            },
+            {
+                "latencyMs": 637.3199999999994,
+                "apiEndpoint": "POST /admin/user/:userId/shops/:shopId/add-points"
+            },
+            {
+                "latencyMs": 406.75,
+                "apiEndpoint": "PATCH /admin/shops/:shopId/activation"
+            },
+            {
+                "latencyMs": 317.96,
+                "apiEndpoint": "POST /shops/:shopId/inventory"
+            },
+            {
+                "latencyMs": 115.52,
+                "apiEndpoint": "POST /admin/shops/validate-before-update"
+            },
+            {
+                "latencyMs": 105.16,
+                "apiEndpoint": "PATCH /admin/shops/shopInfo/update"
+            }
+        ]
+    },
+    {
+        "latencyMs": 2471.0399999999995,
+        "serviceId": "0ad65999-77d5-4f2f-8cd3-33bcd4ec485a",
+        "serviceName": "yc-loyalty",
+        "apiLatencies": [
+            {
+                "latencyMs": 5510,
+                "apiEndpoint": "POST /v1/online-shop/orders/assistedOrder"
+            },
+            {
+                "latencyMs": 4442.5599999999995,
+                "apiEndpoint": "POST /v1/online-shop/discount/shopDiscounts"
+            },
+            {
+                "latencyMs": 2726,
+                "apiEndpoint": "POST /v1/users"
+            },
+            {
+                "latencyMs": 2640.249999999999,
+                "apiEndpoint": "GET /v1/online-shop/orders/history"
+            },
+            {
+                "latencyMs": 2108,
+                "apiEndpoint": "GET /v1/loyalty-user/loyalty-campaigns"
+            },
+            {
+                "latencyMs": 1950.2199999999996,
+                "apiEndpoint": "POST /ap_user/login"
+            },
+            {
+                "latencyMs": 1463.52,
+                "apiEndpoint": "PATCH /v1/admin/shops/:shopId/status"
+            },
+            {
+                "latencyMs": 1409.61,
+                "apiEndpoint": "PATCH /v1/admin/shops/:shopId/re-activate"
+            },
+            {
+                "latencyMs": 1402.8,
+                "apiEndpoint": "GET /v1/loyalty/transactions"
+            },
+            {
+                "latencyMs": 1286.9,
+                "apiEndpoint": "POST /v1/online-shop/discount/coupon-audit"
+            }
+        ]
+    },
+    {
+        "latencyMs": 2246.68,
+        "serviceId": "07e0bd12-e2cc-48b2-b85e-edadf6e19d9b",
+        "serviceName": "fc-mobile-api",
+        "apiLatencies": [
+            {
+                "latencyMs": 3186.2999999999997,
+                "apiEndpoint": "POST /fc_mobile/spread-and-spray"
+            },
+            {
+                "latencyMs": 2239.32,
+                "apiEndpoint": "POST /fc_mobile/fertilizer-calculator"
+            },
+            {
+                "latencyMs": 1626,
+                "apiEndpoint": "GET /fc_mobile/farmings/:farmingUuid/fertilizer-calculator-form"
+            },
+            {
+                "latencyMs": 1358.52,
+                "apiEndpoint": "POST /fc_mobile/farmings/:farmingUuid/fertilizer-calculator-plans"
+            },
+            {
+                "latencyMs": 66,
+                "apiEndpoint": "GET /fc_mobile/farmings/:farmingUuid/fertilizer-calculator-plans"
+            },
+            {
+                "latencyMs": 65.95,
+                "apiEndpoint": "GET /fc_mobile/farmings/:farmingUuid/fertilizer-calculator-plans/:uuid"
+            },
+            {
+                "latencyMs": 5.98,
+                "apiEndpoint": "DELETE /fc_mobile/farmings/:farmingUuid/fertilizer-calculator-plans/:uuid"
+            }
+        ]
+    },
+    {
+        "latencyMs": 1877.55,
+        "serviceId": "db8c1a4c-bd6d-4ab1-b563-20e5b5b4a10c",
+        "serviceName": "yc-reporting-service",
+        "apiLatencies": [
+            {
+                "latencyMs": 2329.4199999999987,
+                "apiEndpoint": "GET /admin/inventory"
+            },
+            {
+                "latencyMs": 1720.6799999999998,
+                "apiEndpoint": "GET /admin/campaign-transactions"
+            },
+            {
+                "latencyMs": 915.6,
+                "apiEndpoint": "GET /admin/campaigns"
+            }
+        ]
+    },
+    {
+        "latencyMs": 1682.9799999999998,
+        "serviceId": "796da974-c090-40b5-8182-de812dcfba33",
+        "serviceName": "yc-marketplace-be",
+        "apiLatencies": [
+            {
+                "latencyMs": 19781.33999999975,
+                "apiEndpoint": "POST /discount/userdiscounts"
+            },
+            {
+                "latencyMs": 4648,
+                "apiEndpoint": "POST /orders/assistedOrder"
+            },
+            {
+                "latencyMs": 3786.15,
+                "apiEndpoint": "POST /orders/:orderId/dispute"
+            },
+            {
+                "latencyMs": 2634.599999999999,
+                "apiEndpoint": "GET /farmer/order"
+            },
+            {
+                "latencyMs": 2134.54,
+                "apiEndpoint": "PATCH /orders/:orderId"
+            },
+            {
+                "latencyMs": 1410.3,
+                "apiEndpoint": "POST /farmer/profile"
+            },
+            {
+                "latencyMs": 1209.2399999999993,
+                "apiEndpoint": "POST /orders"
+            },
+            {
+                "latencyMs": 1190.6399999999999,
+                "apiEndpoint": "GET /marketplace/referralcode/validate"
+            },
+            {
+                "latencyMs": 1064.22,
+                "apiEndpoint": "POST /shops/search"
+            },
+            {
+                "latencyMs": 1001.9799999999999,
+                "apiEndpoint": "GET /ap_user/permissions"
+            }
+        ]
+    },
+    {
+        "latencyMs": 1206.96,
+        "serviceId": "b60cc7de-c568-4a82-9b27-8294287a5db6",
+        "serviceName": "dgl-zendesk-service",
+        "apiLatencies": [
+            {
+                "latencyMs": 1203.39,
+                "apiEndpoint": "http.client.yara.create_order_dispute_ticket"
+            },
+            {
+                "latencyMs": 1156,
+                "apiEndpoint": "http.client.yara.create_external_user"
+            }
+        ]
+    },
+    {
+        "latencyMs": 170.85999999999999,
+        "serviceId": "18213898-5447-4cf1-a43a-680021532d17",
+        "serviceName": "yc-product-service",
+        "apiLatencies": [
+            {
+                "latencyMs": 307.3199999999998,
+                "apiEndpoint": "GET /products/:productId/shops"
+            },
+            {
+                "latencyMs": 51.14999999999999,
+                "apiEndpoint": "GET /products"
+            }
+        ]
+    }
+]

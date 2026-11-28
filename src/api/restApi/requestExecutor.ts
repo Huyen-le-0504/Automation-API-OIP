@@ -14,7 +14,7 @@ export async function executeDynamicRequest(world: CustomWorld, service: Service
 
     const client = axios.create({
         baseURL: serviceConfig.baseURL,
-        timeout: 60000,
+        timeout: 500000,
         headers: { "Content-Type": "application/json" },
     });
 

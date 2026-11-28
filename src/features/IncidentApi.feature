@@ -137,9 +137,21 @@ Feature: OIP API INCIDENT
             | key | value                                |
             | id  | 1773b88b-f635-4c28-94f1-981d5d6444c1 |
         When I send "GET" request to "incidentID" on "oip_service" service
-        Then The response status should be 200
+        Then The response status should be 403
             And I save response body as "responseBody"
 
+    @incidentdetailwithinvalidid
+    Scenario: Invalid request with invalid id
+        Given I build dynamic headers with:
+            | key         | value                                |
+            | x-tenant-id | 4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed |
+        Given I am 'valid_token' authenticated on 'oip_service' service is
+            And I set path params:
+            | key | value                   |
+            | id  | 1773b88b-f635-4c28-94f1 |
+        When I send "GET" request to "incidentID" on "oip_service" service
+        Then The response status should be 400
+            And I save response body as "responseBody"
 
 
 

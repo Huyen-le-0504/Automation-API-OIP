@@ -6,10 +6,11 @@ import { executeDynamicRequest } from "../api/restApi/requestExecutor";
 import { readJsonPath } from "../api/response/jsonPath";
 import type { CustomWorld } from "../support/world";
 import { Utils } from "../common/utils/utils";
-import { ApiEndpoints, ApiEndpointKey } from "../api/endpoints/apiEndpoints";
+import { ApiEndpointKey } from "../api/endpoints/apiEndpoints";
 import { assertSchema } from "../api/response/validator";
 import { ApiValidator } from "../api/validator/validator";
-import { config, ServiceName } from "../support/config";
+import { ServiceName } from "../support/config";
+import { expect } from "chai";
 
 type TableRow = { key: string; value: string };
 
@@ -83,8 +84,8 @@ When("I store response field {string} as {string}", function (this: CustomWorld,
 
     this.sharedParams[paramName] = value;
 
-    console.log(`✅ Stored response field [${fieldPath}] → {{${paramName}}}`);
-    console.log(`📦 sharedParams:\n${JSON.stringify(this.sharedParams, null, 2)}`);
+    console.log(`Stored response field [${fieldPath}] → {{${paramName}}}`);
+    console.log(`sharedParams:\n${JSON.stringify(this.sharedParams, null, 2)}`);
 });
 
 Then("The response status should be {int}", function (this: CustomWorld, expected: number) {
@@ -131,4 +132,17 @@ Then("The array {string} should have length less than {int}", function (path: st
 Then("The response should contain:", function (dataTable: DataTable) {
     const rows = dataTable.hashes() as TableRow[];
     ApiValidator.containsJson(this.response.data, rows);
+});
+Then("I verify service latency from file {string}", async function (fileName: string) {
+    const expectedData = Utils.loadResponsePayload(fileName);
+    console.log("Status:", this.response.status);
+    console.log("Data:", this.response.data);
+    for (const service of expectedData) {
+        ApiValidator.verifyServiceLatency(this.response.data, service);
+    }
+});
+Then("I verify P95 P99 from file {string}", async function (fileName: string) {
+    const expectedData = Utils.loadResponsePayload(fileName);
+    const actualData = this.response.data;
+    ApiValidator.verifyP95P99FromJson(actualData, expectedData);
 });

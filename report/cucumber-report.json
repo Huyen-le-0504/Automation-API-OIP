@@ -4,10 +4,10 @@
     "elements": [
       {
         "description": "",
-        "id": "oip-api-overview;invalid-request-with-invalid-token",
+        "id": "oip-api-dashboard;valid-request",
         "keyword": "Scenario",
-        "line": 34,
-        "name": "Invalid request with invalid token",
+        "line": 325,
+        "name": "Valid request",
         "steps": [
           {
             "arguments": [
@@ -29,85 +29,29 @@
               }
             ],
             "keyword": "Given ",
-            "line": 25,
+            "line": 326,
             "name": "I build dynamic headers with:",
             "match": {
-              "location": "src\\steps\\dynamicApiSteps.ts:28"
+              "location": "src\\steps\\dynamicApiSteps.ts:29"
             },
             "result": {
               "status": "passed",
-              "duration": 458799
+              "duration": 447300
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 28,
-            "name": "I am 'invalid_token' authenticated on 'oip_service' service is",
+            "line": 329,
+            "name": "I am 'valid_token' authenticated on 'oip_service' service is",
             "match": {
               "location": "src\\steps\\authSteps.ts:6"
             },
             "result": {
               "status": "passed",
-              "duration": 525200
+              "duration": 1198399
             }
           },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 29,
-            "name": "I send \"GET\" request to \"kafkasummary\" on \"oip_service\" service",
-            "match": {
-              "location": "src\\steps\\dynamicApiSteps.ts:69"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 901376100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 30,
-            "name": "The response status should be 403",
-            "match": {
-              "location": "src\\steps\\dynamicApiSteps.ts:90"
-            },
-            "result": {
-              "status": "failed",
-              "duration": 4759199,
-              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n    at Proxy.<anonymous> (C:\\Users\\Ngoc Huyen\\Documents\\github cucumber\\auto-oip\\Automation-API-OIP\\node_modules\\playwright\\lib\\matchers\\expect.js:224:24)\n    at ApiValidator.statusCode (C:\\Users\\Ngoc Huyen\\Documents\\github cucumber\\auto-oip\\Automation-API-OIP\\src\\api\\validator\\validator.ts:25:33)\n    at CustomWorld.<anonymous> (C:\\Users\\Ngoc Huyen\\Documents\\github cucumber\\auto-oip\\Automation-API-OIP\\src\\steps\\dynamicApiSteps.ts:91:18)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 31,
-            "name": "I save response body as \"responseBody\"",
-            "match": {
-              "location": "src\\steps\\dynamicApiSteps.ts:100"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@kafkamonitoringwithinvalidtoken",
-            "line": 23
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "oip-api-overview;invalid-request-with-invalid-token",
-        "keyword": "Scenario",
-        "line": 35,
-        "name": "Invalid request with invalid token",
-        "steps": [
           {
             "arguments": [
               {
@@ -120,92 +64,97 @@
                   },
                   {
                     "cells": [
-                      "x-tenant-id",
-                      "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed"
+                      "projectKey",
+                      ""
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "timeScale",
+                      "30d"
                     ]
                   }
                 ]
               }
             ],
-            "keyword": "Given ",
-            "line": 25,
-            "name": "I build dynamic headers with:",
+            "keyword": "And ",
+            "line": 330,
+            "name": "I build dynamic query params with:",
             "match": {
-              "location": "src\\steps\\dynamicApiSteps.ts:28"
+              "location": "src\\steps\\dynamicApiSteps.ts:50"
             },
             "result": {
               "status": "passed",
-              "duration": 90599
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 28,
-            "name": "I am 'no_token' authenticated on 'oip_service' service is",
-            "match": {
-              "location": "src\\steps\\authSteps.ts:6"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 158299
+              "duration": 317999
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 29,
-            "name": "I send \"GET\" request to \"kafkasummary\" on \"oip_service\" service",
+            "line": 334,
+            "name": "I send \"GET\" request to \"latencyTopServices\" on \"oip_service\" service",
             "match": {
-              "location": "src\\steps\\dynamicApiSteps.ts:69"
+              "location": "src\\steps\\dynamicApiSteps.ts:70"
             },
             "result": {
               "status": "passed",
-              "duration": 361004799
+              "duration": 1174717499
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 30,
-            "name": "The response status should be 403",
+            "line": 335,
+            "name": "The response status should be 200",
             "match": {
-              "location": "src\\steps\\dynamicApiSteps.ts:90"
+              "location": "src\\steps\\dynamicApiSteps.ts:91"
             },
             "result": {
-              "status": "failed",
-              "duration": 421000,
-              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n    at Proxy.<anonymous> (C:\\Users\\Ngoc Huyen\\Documents\\github cucumber\\auto-oip\\Automation-API-OIP\\node_modules\\playwright\\lib\\matchers\\expect.js:224:24)\n    at ApiValidator.statusCode (C:\\Users\\Ngoc Huyen\\Documents\\github cucumber\\auto-oip\\Automation-API-OIP\\src\\api\\validator\\validator.ts:25:33)\n    at CustomWorld.<anonymous> (C:\\Users\\Ngoc Huyen\\Documents\\github cucumber\\auto-oip\\Automation-API-OIP\\src\\steps\\dynamicApiSteps.ts:91:18)"
+              "status": "passed",
+              "duration": 2016099
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 31,
+            "line": 336,
             "name": "I save response body as \"responseBody\"",
             "match": {
-              "location": "src\\steps\\dynamicApiSteps.ts:100"
+              "location": "src\\steps\\dynamicApiSteps.ts:101"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 645299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 337,
+            "name": "I verify service latency from file \"expectedLatency\"",
+            "match": {
+              "location": "src\\steps\\dynamicApiSteps.ts:136"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16472700
             }
           }
         ],
         "tags": [
           {
-            "name": "@kafkamonitoringwithinvalidtoken",
-            "line": 23
+            "name": "@latencytopserviceslistofapi",
+            "line": 324
           }
         ],
         "type": "scenario"
       }
     ],
-    "id": "oip-api-overview",
+    "id": "oip-api-dashboard",
     "line": 1,
     "keyword": "Feature",
-    "name": "OIP API OVERVIEW",
+    "name": "OIP API DASHBOARD",
     "tags": [],
-    "uri": "src\\features\\OverviewApi.feature"
+    "uri": "src\\features\\DashboardApi.feature"
   }
 ]
