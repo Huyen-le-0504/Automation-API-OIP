@@ -1,0 +1,599 @@
+{
+    "moduleId": "e7413083-4eac-4805-9900-f07cd86f5eea",
+    "timeScale": "24h",
+    "meta": { "paging": { "totalItems": 1, "currentPage": 1, "itemsPerPage": 100, "totalPages": 1 } },
+    "data": [
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T05:06:22.214",
+            "type": "log",
+            "log": {
+                "id": "c48fb7bb-dc35-405b-a36a-00f3ca1e6b98",
+                "createdAt": "2026-05-22T05:06:22.214",
+                "updatedAt": "2026-05-22T05:06:22.214",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "ff66037e-bb76-4173-95ae-0088146cb8b5",
+                "value": "{\"timestamp\":1779426,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"5eb2d25a66dc3f83c92977e2939baa78\",\"spanId\":\"8a6469cbf9bec90a\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":809}],\"rawData\":{\"startTime\":1779426380887,\"endTime\":1779426381696.8486,\"duration\":809.848613,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779426382213,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T05:06:21.92",
+            "type": "log",
+            "log": {
+                "id": "a8b0e692-fdd9-49e9-a99c-79c90a484aed",
+                "createdAt": "2026-05-22T05:06:21.92",
+                "updatedAt": "2026-05-22T05:06:21.92",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "ff66037e-bb76-4173-95ae-0088146cb8b5",
+                "value": "{\"timestamp\":1779426,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"5eb2d25a66dc3f83c92977e2939baa78\",\"spanId\":\"9498b42964982e7c\",\"parentSpanId\":\"48d803beebef5874\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":798}],\"rawData\":{\"startTime\":1779426380896,\"endTime\":1779426381694.8223,\"duration\":798.822261,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"5eb2d25a66dc3f83c92977e2939baa78\",\"spanId\":\"9498b42964982e7c\",\"name\":\"span_request_data\",\"timestamp\":1779426380896.886,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779426381919,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T04:19:37.298",
+            "type": "log",
+            "log": {
+                "id": "fe11c744-ed19-4469-bc96-8d8a64876741",
+                "createdAt": "2026-05-22T04:19:37.298",
+                "updatedAt": "2026-05-22T04:19:37.298",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "ff66037e-bb76-4173-95ae-0088146cb8b5",
+                "value": "{\"timestamp\":1779423,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"fa9a88740b5c18a44f5f917d4332240e\",\"spanId\":\"63382261a3d88a2a\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":825}],\"rawData\":{\"startTime\":1779423575959,\"endTime\":1779423576784.9287,\"duration\":825.928706,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779423577297,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T04:19:36.986",
+            "type": "log",
+            "log": {
+                "id": "2c89b05c-c701-43e1-aaae-23cf6b7f4fda",
+                "createdAt": "2026-05-22T04:19:36.986",
+                "updatedAt": "2026-05-22T04:19:36.986",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "ff66037e-bb76-4173-95ae-0088146cb8b5",
+                "value": "{\"timestamp\":1779423,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"fa9a88740b5c18a44f5f917d4332240e\",\"spanId\":\"312948a4c93583f6\",\"parentSpanId\":\"f6d3074f5449e4ac\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":814}],\"rawData\":{\"startTime\":1779423575968,\"endTime\":1779423576782.1877,\"duration\":814.187715,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"fa9a88740b5c18a44f5f917d4332240e\",\"spanId\":\"312948a4c93583f6\",\"name\":\"span_request_data\",\"timestamp\":1779423575968.6257,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779423576985,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T04:14:33.438",
+            "type": "log",
+            "log": {
+                "id": "9130a28d-2a27-41f8-8c8a-f3e816af52a5",
+                "createdAt": "2026-05-22T04:14:33.438",
+                "updatedAt": "2026-05-22T04:14:33.438",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "ff66037e-bb76-4173-95ae-0088146cb8b5",
+                "value": "{\"timestamp\":1779423,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"4202fe9b5b92259f57fd869c8f6c1706\",\"spanId\":\"d9814b24d64e4ad2\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":934}],\"rawData\":{\"startTime\":1779423271991,\"endTime\":1779423272925.5044,\"duration\":934.50435,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779423273437,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T04:14:33.023",
+            "type": "log",
+            "log": {
+                "id": "0b7d62c8-6b25-4028-afc5-2125e0eb95e9",
+                "createdAt": "2026-05-22T04:14:33.023",
+                "updatedAt": "2026-05-22T04:14:33.023",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "ff66037e-bb76-4173-95ae-0088146cb8b5",
+                "value": "{\"timestamp\":1779423,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"4202fe9b5b92259f57fd869c8f6c1706\",\"spanId\":\"6fff1ce3af025f54\",\"parentSpanId\":\"bae2e76ccdeb779f\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":922}],\"rawData\":{\"startTime\":1779423272001,\"endTime\":1779423272923.719,\"duration\":922.719114,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"ff66037e-bb76-4173-95ae-0088146cb8b5\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"4202fe9b5b92259f57fd869c8f6c1706\",\"spanId\":\"6fff1ce3af025f54\",\"name\":\"span_request_data\",\"timestamp\":1779423272001.646,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779423273022,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:58:28.682",
+            "type": "log",
+            "log": {
+                "id": "ee9131b8-e900-4bb1-ad55-22dba088b944",
+                "createdAt": "2026-05-22T03:58:28.682",
+                "updatedAt": "2026-05-22T03:58:28.682",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "b98a6b75-016c-460e-a648-0f80d9f40f86",
+                "value": "{\"timestamp\":1779422,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"cf9372ddb3b0e04fc1ddbb7be4443d2c\",\"spanId\":\"c4981da7680e826c\",\"parentSpanId\":\"395256f2f5995b61\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":316}],\"rawData\":{\"startTime\":1779422307667,\"endTime\":1779422307983.0378,\"duration\":316.037898,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"cf9372ddb3b0e04fc1ddbb7be4443d2c\",\"spanId\":\"c4981da7680e826c\",\"name\":\"span_request_data\",\"timestamp\":1779422307667.6726,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779422308682,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:58:28.112",
+            "type": "log",
+            "log": {
+                "id": "d5dfaa63-8f10-4349-9237-357414001fc6",
+                "createdAt": "2026-05-22T03:58:28.112",
+                "updatedAt": "2026-05-22T03:58:28.112",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "b98a6b75-016c-460e-a648-0f80d9f40f86",
+                "value": "{\"timestamp\":1779422,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"cf9372ddb3b0e04fc1ddbb7be4443d2c\",\"spanId\":\"fa9b5ae85bb0eb92\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":332}],\"rawData\":{\"startTime\":1779422307653,\"endTime\":1779422307985.3154,\"duration\":332.315375,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779422308112,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:53:47.007",
+            "type": "log",
+            "log": {
+                "id": "8c0e6b6c-2c90-4c4f-ab1f-bb29d1179a34",
+                "createdAt": "2026-05-22T03:53:47.007",
+                "updatedAt": "2026-05-22T03:53:47.007",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "b98a6b75-016c-460e-a648-0f80d9f40f86",
+                "value": "{\"timestamp\":1779422,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"0c2c74564adda89783c2e58a0718059c\",\"spanId\":\"2a69fe4e0d415a52\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":657}],\"rawData\":{\"startTime\":1779422025833,\"endTime\":1779422026490.177,\"duration\":657.176907,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779422027006,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:53:46.772",
+            "type": "log",
+            "log": {
+                "id": "673fab15-cf0c-476f-ac25-aeb2ea31b55a",
+                "createdAt": "2026-05-22T03:53:46.772",
+                "updatedAt": "2026-05-22T03:53:46.772",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "b98a6b75-016c-460e-a648-0f80d9f40f86",
+                "value": "{\"timestamp\":1779422,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"0c2c74564adda89783c2e58a0718059c\",\"spanId\":\"f97fd7a573d2e97c\",\"parentSpanId\":\"6e521b89ae78a3fa\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":651}],\"rawData\":{\"startTime\":1779422025837,\"endTime\":1779422026488.8362,\"duration\":651.836172,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"0c2c74564adda89783c2e58a0718059c\",\"spanId\":\"f97fd7a573d2e97c\",\"name\":\"span_request_data\",\"timestamp\":1779422025837.6836,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779422026772,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:53:46.687",
+            "type": "log",
+            "log": {
+                "id": "151c29dd-ae60-4ccd-b644-1a0dea87a30c",
+                "createdAt": "2026-05-22T03:53:46.687",
+                "updatedAt": "2026-05-22T03:53:46.687",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "b98a6b75-016c-460e-a648-0f80d9f40f86",
+                "value": "{\"timestamp\":1779422,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"c8458d3166ff722d6096519c3d0d8e76\",\"spanId\":\"627fac65f177b289\",\"parentSpanId\":\"5dd3853616034d80\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":701}],\"rawData\":{\"startTime\":1779422024997,\"endTime\":1779422025698.957,\"duration\":701.957071,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"c8458d3166ff722d6096519c3d0d8e76\",\"spanId\":\"627fac65f177b289\",\"name\":\"span_request_data\",\"timestamp\":1779422024997.6047,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779422026687,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:53:46.215",
+            "type": "log",
+            "log": {
+                "id": "6f8ac632-78f1-4475-a54f-098883b09b15",
+                "createdAt": "2026-05-22T03:53:46.215",
+                "updatedAt": "2026-05-22T03:53:46.215",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "b98a6b75-016c-460e-a648-0f80d9f40f86",
+                "value": "{\"timestamp\":1779422,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"c8458d3166ff722d6096519c3d0d8e76\",\"spanId\":\"e8d2e3d7b8117d76\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":709}],\"rawData\":{\"startTime\":1779422024992,\"endTime\":1779422025701.1616,\"duration\":709.161505,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"b98a6b75-016c-460e-a648-0f80d9f40f86\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779422026214,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:53:09.364",
+            "type": "log",
+            "log": {
+                "id": "e5f5dcaa-48d7-437a-b8b7-55c795a54a22",
+                "createdAt": "2026-05-22T03:53:09.364",
+                "updatedAt": "2026-05-22T03:53:09.364",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "4c066c00-75b0-45e1-b58b-f050adf8fbe3",
+                "value": "{\"timestamp\":1779421,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"c906cbc520f7ffc8e258ee17b66e2ae9\",\"spanId\":\"2678e6350dc9132a\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":739}],\"rawData\":{\"startTime\":1779421988111,\"endTime\":1779421988850.081,\"duration\":739.081065,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779421989364,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:53:09.137",
+            "type": "log",
+            "log": {
+                "id": "5ee6b14b-f6b7-40c9-b959-86b0c65ec622",
+                "createdAt": "2026-05-22T03:53:09.137",
+                "updatedAt": "2026-05-22T03:53:09.137",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "4c066c00-75b0-45e1-b58b-f050adf8fbe3",
+                "value": "{\"timestamp\":1779421,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"c906cbc520f7ffc8e258ee17b66e2ae9\",\"spanId\":\"9d055b545a3e66a8\",\"parentSpanId\":\"816b9dfd16a777df\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":725}],\"rawData\":{\"startTime\":1779421988122,\"endTime\":1779421988847.4878,\"duration\":725.487695,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"c906cbc520f7ffc8e258ee17b66e2ae9\",\"spanId\":\"9d055b545a3e66a8\",\"name\":\"span_request_data\",\"timestamp\":1779421988122.6028,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779421989136,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:47:40.239",
+            "type": "log",
+            "log": {
+                "id": "8cca87a3-4d2e-4d50-a3a2-d4563976d25e",
+                "createdAt": "2026-05-22T03:47:40.239",
+                "updatedAt": "2026-05-22T03:47:40.239",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "4c066c00-75b0-45e1-b58b-f050adf8fbe3",
+                "value": "{\"timestamp\":1779421,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"9ca0d6a863a601b032e4919b91d13181\",\"spanId\":\"f085bea99bf3404e\",\"parentSpanId\":\"208af306b3c65ba3\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":261}],\"rawData\":{\"startTime\":1779421659222,\"endTime\":1779421659483.794,\"duration\":261.793878,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"9ca0d6a863a601b032e4919b91d13181\",\"spanId\":\"f085bea99bf3404e\",\"name\":\"span_request_data\",\"timestamp\":1779421659222.624,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779421660239,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:47:39.726",
+            "type": "log",
+            "log": {
+                "id": "b33e441a-e33f-46a1-9a7c-f65dba8bd3b3",
+                "createdAt": "2026-05-22T03:47:39.726",
+                "updatedAt": "2026-05-22T03:47:39.726",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "4c066c00-75b0-45e1-b58b-f050adf8fbe3",
+                "value": "{\"timestamp\":1779421,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"9ca0d6a863a601b032e4919b91d13181\",\"spanId\":\"efd8e1dc27104948\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":273}],\"rawData\":{\"startTime\":1779421659213,\"endTime\":1779421659486.2422,\"duration\":273.242164,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779421659726,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:47:38.515",
+            "type": "log",
+            "log": {
+                "id": "b03b6cd5-bd92-49f7-aa88-2ec9ea757349",
+                "createdAt": "2026-05-22T03:47:38.515",
+                "updatedAt": "2026-05-22T03:47:38.515",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "4c066c00-75b0-45e1-b58b-f050adf8fbe3",
+                "value": "{\"timestamp\":1779421,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"6cfe5b1ad8e39a6b08aeb979d5cbce0b\",\"spanId\":\"0ea4709d4673be2b\",\"parentSpanId\":\"dbc8ec27190a55e9\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":279}],\"rawData\":{\"startTime\":1779421657717,\"endTime\":1779421657996.5945,\"duration\":279.594465,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"6cfe5b1ad8e39a6b08aeb979d5cbce0b\",\"spanId\":\"0ea4709d4673be2b\",\"name\":\"span_request_data\",\"timestamp\":1779421657717.633,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779421658514,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:47:38.17",
+            "type": "log",
+            "log": {
+                "id": "e51ff73b-22e4-4880-a0df-e9b31e955bba",
+                "createdAt": "2026-05-22T03:47:38.17",
+                "updatedAt": "2026-05-22T03:47:38.17",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "4c066c00-75b0-45e1-b58b-f050adf8fbe3",
+                "value": "{\"timestamp\":1779421,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"6cfe5b1ad8e39a6b08aeb979d5cbce0b\",\"spanId\":\"605d5f1e81f48a43\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":289}],\"rawData\":{\"startTime\":1779421657709,\"endTime\":1779421657998.3098,\"duration\":289.309747,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"4c066c00-75b0-45e1-b58b-f050adf8fbe3\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779421658170,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "failed",
+            "createdAt": "2026-05-22T03:35:14.231",
+            "type": "log",
+            "log": {
+                "id": "ce4389c3-ef06-4f75-8db3-f638e2b24616",
+                "createdAt": "2026-05-22T03:35:14.231",
+                "updatedAt": "2026-05-22T03:35:14.231",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "bc6d4e21-6bff-429c-8918-be2b688e0ddb",
+                "value": "{\"timestamp\":1779420,\"eventType\":\"trace\",\"severity\":\"failed\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"ea6bdbd879f9f37bfd59c6ddee6fa6d5\",\"spanId\":\"bbbe133a73b5aad4\",\"parentSpanId\":\"f4d0bff067523c5e\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":22738}],\"rawData\":{\"startTime\":1779420890637,\"endTime\":1779420913375.985,\"duration\":22738.985,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"ea6bdbd879f9f37bfd59c6ddee6fa6d5\",\"spanId\":\"bbbe133a73b5aad4\",\"name\":\"span_request_data\",\"timestamp\":1779420890637.6873,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779420914213,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"incidentId\":\"0b3f1d8b-a4e4-480c-9829-9b324da9b723\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "failed",
+            "createdAt": "2026-05-22T03:35:13.915",
+            "type": "log",
+            "log": {
+                "id": "2df17646-0732-4ca6-86e6-dbe51d71ad5a",
+                "createdAt": "2026-05-22T03:35:13.915",
+                "updatedAt": "2026-05-22T03:35:13.915",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "bc6d4e21-6bff-429c-8918-be2b688e0ddb",
+                "value": "{\"timestamp\":1779420,\"eventType\":\"trace\",\"severity\":\"failed\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"ea6bdbd879f9f37bfd59c6ddee6fa6d5\",\"spanId\":\"287056962e6e76b5\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":23401}],\"rawData\":{\"startTime\":1779420889980,\"endTime\":1779420913381.4016,\"duration\":23401.40154,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779420913896,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"incidentId\":\"0b3f1d8b-a4e4-480c-9829-9b324da9b723\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "failed",
+            "createdAt": "2026-05-22T03:31:20.809",
+            "type": "log",
+            "log": {
+                "id": "57d299e1-b02f-4024-9111-16f22deef389",
+                "createdAt": "2026-05-22T03:31:20.809",
+                "updatedAt": "2026-05-22T03:31:20.809",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "bc6d4e21-6bff-429c-8918-be2b688e0ddb",
+                "value": "{\"timestamp\":1779420,\"eventType\":\"trace\",\"severity\":\"failed\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":408,\"customAttributes\":{\"traceId\":\"024d3b6c3e8eed35bab83d0c1157272a\",\"spanId\":\"0927ccc31d9f87eb\",\"parentSpanId\":\"86f17c040e9564b8\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":30342}],\"rawData\":{\"startTime\":1779420649404,\"endTime\":1779420679746.9824,\"duration\":30342.982477,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"024d3b6c3e8eed35bab83d0c1157272a\",\"spanId\":\"0927ccc31d9f87eb\",\"name\":\"span_request_data\",\"timestamp\":1779420649404.7043,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779420680794,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"incidentId\":\"0b3f1d8b-a4e4-480c-9829-9b324da9b723\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "failed",
+            "createdAt": "2026-05-22T03:31:20.776",
+            "type": "log",
+            "log": {
+                "id": "0d9ec2a0-9a95-4e46-9a42-081776a41dcd",
+                "createdAt": "2026-05-22T03:31:20.776",
+                "updatedAt": "2026-05-22T03:31:20.776",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "bc6d4e21-6bff-429c-8918-be2b688e0ddb",
+                "value": "{\"timestamp\":1779420,\"eventType\":\"trace\",\"severity\":\"failed\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":408,\"customAttributes\":{\"traceId\":\"92005b89e597d3133c72429715a62198\",\"spanId\":\"a817f1fcab01403e\",\"parentSpanId\":\"91eed5692aba81ac\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":30270}],\"rawData\":{\"startTime\":1779420649725,\"endTime\":1779420679995.3206,\"duration\":30270.320455,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"92005b89e597d3133c72429715a62198\",\"spanId\":\"a817f1fcab01403e\",\"name\":\"span_request_data\",\"timestamp\":1779420649725.6243,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779420680760,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"incidentId\":\"0b3f1d8b-a4e4-480c-9829-9b324da9b723\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "failed",
+            "createdAt": "2026-05-22T03:31:19.979",
+            "type": "log",
+            "log": {
+                "id": "fb41c80e-c2d3-478f-a0a6-570edcd2f0d8",
+                "createdAt": "2026-05-22T03:31:19.979",
+                "updatedAt": "2026-05-22T03:31:19.979",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "bc6d4e21-6bff-429c-8918-be2b688e0ddb",
+                "value": "{\"timestamp\":1779420,\"eventType\":\"trace\",\"severity\":\"failed\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"024d3b6c3e8eed35bab83d0c1157272a\",\"spanId\":\"12364071a62fc0e6\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":30008}],\"rawData\":{\"startTime\":1779420649394,\"endTime\":1779420679402.415,\"duration\":30008.414951,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779420679962,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"incidentId\":\"0b3f1d8b-a4e4-480c-9829-9b324da9b723\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "failed",
+            "createdAt": "2026-05-22T03:31:19.944",
+            "type": "log",
+            "log": {
+                "id": "f8f17f67-bedd-495a-936a-dd14f9fe0a02",
+                "createdAt": "2026-05-22T03:31:19.944",
+                "updatedAt": "2026-05-22T03:31:19.944",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "bc6d4e21-6bff-429c-8918-be2b688e0ddb",
+                "value": "{\"timestamp\":1779420,\"eventType\":\"trace\",\"severity\":\"failed\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"92005b89e597d3133c72429715a62198\",\"spanId\":\"a8ba9ff1fe3cc5b3\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":30004}],\"rawData\":{\"startTime\":1779420649717,\"endTime\":1779420679721.2078,\"duration\":30004.207726,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"bc6d4e21-6bff-429c-8918-be2b688e0ddb\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779420679923,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"incidentId\":\"0b3f1d8b-a4e4-480c-9829-9b324da9b723\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:07:24.494",
+            "type": "log",
+            "log": {
+                "id": "dfc2bc75-fe7e-4943-aeef-254840970fb3",
+                "createdAt": "2026-05-22T03:07:24.494",
+                "updatedAt": "2026-05-22T03:07:24.494",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "27bd4a21-8d22-489b-83d3-6e03d26ed45b",
+                "value": "{\"timestamp\":1779419,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"27bd4a21-8d22-489b-83d3-6e03d26ed45b\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"7aba122e9f43b15e931454edb7b4d577\",\"spanId\":\"2767060d4aa46d64\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":661}],\"rawData\":{\"startTime\":1779419243358,\"endTime\":1779419244019.8118,\"duration\":661.811744,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"27bd4a21-8d22-489b-83d3-6e03d26ed45b\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779419244493,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:07:24.374",
+            "type": "log",
+            "log": {
+                "id": "a3ca74b6-3bdc-489d-bfb6-be8f1f08d84b",
+                "createdAt": "2026-05-22T03:07:24.374",
+                "updatedAt": "2026-05-22T03:07:24.374",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "27bd4a21-8d22-489b-83d3-6e03d26ed45b",
+                "value": "{\"timestamp\":1779419,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"27bd4a21-8d22-489b-83d3-6e03d26ed45b\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"7aba122e9f43b15e931454edb7b4d577\",\"spanId\":\"b088e225697d2921\",\"parentSpanId\":\"b300f0f2c97a663d\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":658}],\"rawData\":{\"startTime\":1779419243360,\"endTime\":1779419244018.8003,\"duration\":658.800178,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"27bd4a21-8d22-489b-83d3-6e03d26ed45b\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"7aba122e9f43b15e931454edb7b4d577\",\"spanId\":\"b088e225697d2921\",\"name\":\"span_request_data\",\"timestamp\":1779419243360.5928,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779419244373,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:07:23.501",
+            "type": "log",
+            "log": {
+                "id": "9fd9ce3a-3897-409a-a91e-28b3620138ec",
+                "createdAt": "2026-05-22T03:07:23.501",
+                "updatedAt": "2026-05-22T03:07:23.501",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "27bd4a21-8d22-489b-83d3-6e03d26ed45b",
+                "value": "{\"timestamp\":1779419,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"27bd4a21-8d22-489b-83d3-6e03d26ed45b\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"a54054fceee1858698d88ba68b1793fa\",\"spanId\":\"53d4950a88fc4997\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":860}],\"rawData\":{\"startTime\":1779419242129,\"endTime\":1779419242989.2349,\"duration\":860.234766,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"27bd4a21-8d22-489b-83d3-6e03d26ed45b\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779419243501,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:07:23.147",
+            "type": "log",
+            "log": {
+                "id": "c96cf255-aee9-41b8-8d10-fc3f35af7001",
+                "createdAt": "2026-05-22T03:07:23.147",
+                "updatedAt": "2026-05-22T03:07:23.147",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "27bd4a21-8d22-489b-83d3-6e03d26ed45b",
+                "value": "{\"timestamp\":1779419,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"27bd4a21-8d22-489b-83d3-6e03d26ed45b\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"a54054fceee1858698d88ba68b1793fa\",\"spanId\":\"4c13cbbc3fdf81ea\",\"parentSpanId\":\"5edfc90ea58ea8e4\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":856}],\"rawData\":{\"startTime\":1779419242132,\"endTime\":1779419242988.6606,\"duration\":856.66064,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"27bd4a21-8d22-489b-83d3-6e03d26ed45b\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"a54054fceee1858698d88ba68b1793fa\",\"spanId\":\"4c13cbbc3fdf81ea\",\"name\":\"span_request_data\",\"timestamp\":1779419242132.6213,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779419243146,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "18da1477-e9e9-4c44-a867-dc8b1e5dd03b",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:06:37.524",
+            "type": "log",
+            "log": {
+                "id": "645f2795-437b-4151-929f-aa8f0983e645",
+                "createdAt": "2026-05-22T03:06:37.524",
+                "updatedAt": "2026-05-22T03:06:37.524",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "a59efa85-9501-47b7-99f4-63f4870153e5",
+                "value": "{\"timestamp\":1779419,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"a59efa85-9501-47b7-99f4-63f4870153e5\",\"businessContext\":{\"operation\":\"GET /api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"endpoint\":\"/api/v1/loyalty-user/:loyalty_user_id/loyalty-campaigns/rewards/:outcome_id\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"fc910031d8e748a29f38d176cc1ac517\",\"spanId\":\"6c3f9977991befba\",\"parentSpanId\":\"ca8bfe5a50ecdbcd\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":280}],\"rawData\":{\"startTime\":1779419196512,\"endTime\":1779419196792.565,\"duration\":280.564981,\"status\":{\"code\":0},\"environment\":\"preprod\",\"region\":\"indonesia\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"a59efa85-9501-47b7-99f4-63f4870153e5\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}},\"events\":[{\"traceId\":\"fc910031d8e748a29f38d176cc1ac517\",\"spanId\":\"6c3f9977991befba\",\"name\":\"span_request_data\",\"timestamp\":1779419196512.7139,\"attributes\":{\"business.sub_module.step\":\"ViewDetailReward\",\"business.sub_module.step_query\":\"{}\",\"business.sub_module.step_payload\":\"{}\"},\"serviceName\":\"yc-loyalty-intermediate-id-preprod\",\"environment\":\"preprod\",\"region\":\"indonesia\"}]},\"processingMetadata\":{\"processedAt\":1779419197524,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"yc-loyalty-intermediate-id-preprod\"}",
+                "serviceName": "yc-loyalty-intermediate"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T03:06:36.968",
+            "type": "log",
+            "log": {
+                "id": "d8f55943-00b1-4cf7-8d00-827c6de092be",
+                "createdAt": "2026-05-22T03:06:36.968",
+                "updatedAt": "2026-05-22T03:06:36.968",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "a59efa85-9501-47b7-99f4-63f4870153e5",
+                "value": "{\"timestamp\":1779419,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"a59efa85-9501-47b7-99f4-63f4870153e5\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"fc910031d8e748a29f38d176cc1ac517\",\"spanId\":\"91383b027559a5b1\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":290}],\"rawData\":{\"startTime\":1779419196504,\"endTime\":1779419196794.7817,\"duration\":290.781737,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"a59efa85-9501-47b7-99f4-63f4870153e5\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779419196967,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T02:04:13.202",
+            "type": "log",
+            "log": {
+                "id": "444e8032-0dda-4709-af9a-6a2d20d14965",
+                "createdAt": "2026-05-22T02:04:13.202",
+                "updatedAt": "2026-05-22T02:04:13.202",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "84e0f4f2-08b3-4727-9866-e7c825f6c9c1",
+                "value": "{\"timestamp\":1779415,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"84e0f4f2-08b3-4727-9866-e7c825f6c9c1\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"57a078cdf9c2ace56ebd8181c48ee4a7\",\"spanId\":\"edc2ef00dcb89145\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":669}],\"rawData\":{\"startTime\":1779415452162,\"endTime\":1779415452831.8083,\"duration\":669.808238,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"84e0f4f2-08b3-4727-9866-e7c825f6c9c1\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779415453202,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T02:04:13.172",
+            "type": "log",
+            "log": {
+                "id": "ec413207-945b-47ad-a946-181e7ea8e217",
+                "createdAt": "2026-05-22T02:04:13.172",
+                "updatedAt": "2026-05-22T02:04:13.172",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "84e0f4f2-08b3-4727-9866-e7c825f6c9c1",
+                "value": "{\"timestamp\":1779415,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"84e0f4f2-08b3-4727-9866-e7c825f6c9c1\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"ad2c1768b1a26b004b64ecaf15eea3de\",\"spanId\":\"85872c539ccd0937\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":373}],\"rawData\":{\"startTime\":1779415452280,\"endTime\":1779415452653.9915,\"duration\":373.99156,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"84e0f4f2-08b3-4727-9866-e7c825f6c9c1\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779415453172,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T02:03:02.038",
+            "type": "log",
+            "log": {
+                "id": "f91ff88d-26b5-48bd-944c-a7c37d62c6e7",
+                "createdAt": "2026-05-22T02:03:02.038",
+                "updatedAt": "2026-05-22T02:03:02.038",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "2864d30f-dcd2-4242-9e94-a5d0917f0663",
+                "value": "{\"timestamp\":1779415,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"2864d30f-dcd2-4242-9e94-a5d0917f0663\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"7e379c000f3da101c69a2b6fe962f041\",\"spanId\":\"8fb2e2dcf1db6c94\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":569}],\"rawData\":{\"startTime\":1779415380954,\"endTime\":1779415381523.9915,\"duration\":569.991507,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"2864d30f-dcd2-4242-9e94-a5d0917f0663\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779415382038,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T02:03:01.324",
+            "type": "log",
+            "log": {
+                "id": "7dccd7b3-122e-4de6-aedc-dcd131719988",
+                "createdAt": "2026-05-22T02:03:01.324",
+                "updatedAt": "2026-05-22T02:03:01.324",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "2864d30f-dcd2-4242-9e94-a5d0917f0663",
+                "value": "{\"timestamp\":1779415,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"2864d30f-dcd2-4242-9e94-a5d0917f0663\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"769a539c25f76525b95c0fd4e8c9dae8\",\"spanId\":\"7958df34c18f20fc\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":588}],\"rawData\":{\"startTime\":1779415380220,\"endTime\":1779415380808.095,\"duration\":588.094871,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"2864d30f-dcd2-4242-9e94-a5d0917f0663\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779415381324,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T02:01:01.696",
+            "type": "log",
+            "log": {
+                "id": "e03391f9-5a3a-40b0-bccc-e5cb760f3352",
+                "createdAt": "2026-05-22T02:01:01.696",
+                "updatedAt": "2026-05-22T02:01:01.696",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "b58d784f-17d5-47ef-858e-6f2e33e9d055",
+                "value": "{\"timestamp\":1779415,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"b58d784f-17d5-47ef-858e-6f2e33e9d055\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"fd039c16f7e425ff014e7e17f885581c\",\"spanId\":\"0304f508f53c2773\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":675}],\"rawData\":{\"startTime\":1779415260507,\"endTime\":1779415261182.381,\"duration\":675.381009,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"b58d784f-17d5-47ef-858e-6f2e33e9d055\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779415261695,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T01:59:48.47",
+            "type": "log",
+            "log": {
+                "id": "7fb414e5-fc68-4c7a-9f81-4e0a180fe024",
+                "createdAt": "2026-05-22T01:59:48.47",
+                "updatedAt": "2026-05-22T01:59:48.47",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "df4862d0-42d1-4b1d-8cab-28dde0e58e7f",
+                "value": "{\"timestamp\":1779415,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"df4862d0-42d1-4b1d-8cab-28dde0e58e7f\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"5572452cc089c15d78b9adda8504587a\",\"spanId\":\"f834e3873b2e2d2a\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":705}],\"rawData\":{\"startTime\":1779415187382,\"endTime\":1779415188087.1675,\"duration\":705.167574,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"df4862d0-42d1-4b1d-8cab-28dde0e58e7f\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779415188470,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        },
+        {
+            "sourceId": "345abcde-bcde-4a1c-923e-01c23d45e67f",
+            "sourceType": "otel",
+            "status": "passing",
+            "createdAt": "2026-05-22T01:59:48.469",
+            "type": "log",
+            "log": {
+                "id": "b3e70b6e-9904-4b91-8747-be10b3cc1cc9",
+                "createdAt": "2026-05-22T01:59:48.469",
+                "updatedAt": "2026-05-22T01:59:48.469",
+                "tenantId": "4d1c5d95-5895-48b4-b6f9-74dd3dfc20ed",
+                "correlationId": "df4862d0-42d1-4b1d-8cab-28dde0e58e7f",
+                "value": "{\"timestamp\":1779415,\"eventType\":\"trace\",\"severity\":\"passing\",\"moduleId\":\"Campaign manager\",\"subModuleId\":\"Rewards\",\"correlationId\":\"df4862d0-42d1-4b1d-8cab-28dde0e58e7f\",\"businessContext\":{\"operation\":\"GET /fc/loyalty/v2/campaign-reward-history/:rewardId\",\"endpoint\":\"/fc/loyalty/v2/campaign-reward-history/:rewardId\",\"httpMethod\":\"GET\",\"statusCode\":200,\"customAttributes\":{\"traceId\":\"bf50b546f20be21463c5bc5d42ddaba6\",\"spanId\":\"5b461115475c81cc\"}},\"metrics\":[{\"name\":\"responseTime\",\"value\":278}],\"rawData\":{\"startTime\":1779415188056,\"endTime\":1779415188334.3613,\"duration\":278.36133,\"status\":{\"code\":0},\"environment\":\"preprod\",\"step_number\":\"2\",\"attributes\":{\"event\":{\"platform\":\"web\"},\"business\":{\"session_id\":\"df4862d0-42d1-4b1d-8cab-28dde0e58e7f\",\"module\":\"Campaign manager\",\"sub_module\":\"Rewards\",\"step\":\"ViewDetailReward\",\"step_number\":\"2\"}}},\"processingMetadata\":{\"processedAt\":1779415188469,\"pipelineStage\":\"enrichment\",\"warnings\":[]},\"flowStepId\":\"12345abc-9abc-48fa-901c-89c01d23e45f\",\"serviceName\":\"sh-fc-rewards-service-preprod\"}",
+                "serviceName": "sh-fc-rewards-service"
+            }
+        }
+    ]
+}
